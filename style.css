@@ -1,0 +1,111 @@
+/* === Global Styling === */
+body {
+  background-color: #0d0d0d;
+  color: #e6e6fa;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* === Headings === */
+h1, h2, h3, h4, h5 {
+  color: #b57edc;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(181, 126, 220, 0.6);
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 2.4rem;
+}
+
+h3 {
+  font-size: 1.8rem;
+}
+
+/* === Buttons === */
+.btn-primary, .btn-success, .btn-danger, .btn-outline-secondary {
+  background-color: #b57edc;
+  color: #0d0d0d;
+  border: none;
+  font-weight: 600;
+  box-shadow: 0 0 10px rgba(181, 126, 220, 0.5);
+  transition: 0.3s;
+}
+
+.btn-primary:hover, .btn-success:hover, .btn-danger:hover, .btn-outline-secondary:hover {
+  background-color: #d6b4f0;
+  color: black;
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(181, 126, 220, 0.8);
+}
+
+/* === Tables === */
+.table {
+  color: #e6e6fa;
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(181, 126, 220, 0.3);
+}
+
+.table th {
+  color: #b57edc;
+  background-color: #141414;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #121212;
+}
+
+/* === Cards === */
+.card {
+  background-color: #141414;
+  color: #e6e6fa;
+  border: 1px solid #b57edc;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(181, 126, 220, 0.3);
+}
+
+.card-title {
+  color: #b57edc;
+  font-weight: 700;
+}
+
+/* === Footer === */
+footer {
+  border-top: 2px solid #b57edc;
+  font-size: 0.9rem;
+}
+
+/* === Links === */
+a {
+  color: #b57edc;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #d8b8ff;
+}
+
+/* === Upload Form === */
+input[type=file] {
+  background-color: #1a1a1a;
+  color: #b57edc;
+  border: 2px solid #b57edc;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+input[type=file]::file-selector-button {
+  background-color: #b57edc;
+  color: black;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}

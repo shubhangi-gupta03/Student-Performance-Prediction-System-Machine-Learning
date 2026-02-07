@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center text-primary mb-4">📉 Fail Report & Recommendations</h2>
+
+<p class="text-muted text-center">
+  Below are students predicted to fail, with reasons and suggestions.
+</p>
+
+{% if tables %}
+  <div class="table-responsive mt-4">
+    {{ tables[0] | safe }}
+  </div>
+  <div class="text-center mt-4">
+    <a href="{{ url_for('download_fails') }}" class="btn btn-danger">
+      ⬇️ Download Fail Report (CSV)
+    </a>
+  </div>
+{% else %}
+  <div class="alert alert-info text-center mt-4">
+    No fail report found. Please upload a CSV to generate results.
+  </div>
+{% endif %}
+{% endblock %}

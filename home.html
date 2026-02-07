@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container text-center mt-5">
+
+    <h1 class="display-4" style="color:#b57edc; font-weight:900;">
+        Student Performance Predictor 🎓
+    </h1>
+    <p class="text-light mt-3 mb-4">
+        Upload your CSV file containing student academic details and predict whether a student will Pass or Fail.
+    </p>
+
+    <div class="card p-3 mx-auto" style="max-width:600px; background-color:#1a1a1d; border:2px solid #b57edc; border-radius:12px;">
+        <h4 class="text-light fw-bold" style="color:#b57edc;">Required CSV Format</h4>
+        <p class="text-light">Your file must include these columns:</p>
+
+        <ul class="text-start" style="color:#b57edc; font-size:17px; font-weight:600;">
+            <li>age</li>
+            <li>study_hours</li>
+            <li>attendance</li>
+            <li>G1 (1st Term Grade)</li>
+            <li>G2 (2nd Term Grade)</li>
+            <li>G3 (Final Exam Grade)</li>
+            <li>previous_failures</li>
+            <li>family_support</li>
+        </ul>
+    </div>
+
+    <a href="{{ url_for('upload_page') }}" class="btn btn-lg mt-4" 
+       style="background-color:#b57edc; color:#000; font-weight:700; border-radius:10px;">
+       ➕ Upload Your CSV
+    </a>
+
+</div>
+{% endblock %}
+

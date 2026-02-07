@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center text-primary mb-4">📂 Upload CSV & Predict Results</h2>
+
+<form method="post" enctype="multipart/form-data" class="mb-4">
+  <div class="input-group">
+    <input type="file" class="form-control" name="file" accept=".csv" required>
+    <button class="btn btn-success" type="submit">Upload & Predict</button>
+  </div>
+</form>
+
+{% if tables %}
+  <div class="mt-5">
+    <h4 class="text-secondary">Prediction Results (sample)</h4>
+    <div class="table-responsive">
+      {{ tables[0] | safe }}
+    </div>
+  </div>
+{% endif %}
+
+{% if graphHTML %}
+  <div class="mt-5">
+    <h4 class="text-secondary">Performance Distribution</h4>
+    {{ graphHTML | safe }}
+  </div>
+{% endif %}
+{% endblock %}
+
